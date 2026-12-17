@@ -1,0 +1,19 @@
+.build/
+.DS_Store
+Fixtures-*/
+
+# Local configuration, signing keys and exported backup receipts
+.env
+.env.*
+*.conf
+*.p12
+*.pem
+*.key
+*.mobileprovision
+GoogleClient.json
+client_secret*.json
+credentials*.json
+CloudShelf-*.json
+CloudShelf*.app/
+*.log
+CloudShelf Backups*.json

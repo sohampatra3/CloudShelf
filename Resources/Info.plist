@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>CloudShelf</string>
+    <key>CFBundleDisplayName</key><string>CloudShelf</string>
+    <key>CFBundleExecutable</key><string>CloudShelf</string>
+    <key>CFBundleIdentifier</key><string>app.soham.CloudShelf</string>
+    <key>CFBundleIconFile</key><string>CloudShelf.icns</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.2.1</string>
+    <key>CFBundleVersion</key><string>4</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>CloudShelf measures local storage and manages the Downloads items you select.</string>
+    <key>NSDesktopFolderUsageDescription</key><string>CloudShelf measures and manages local Desktop files when you add this folder.</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>CloudShelf measures and manages local Documents files when you add this folder.</string>
+    <key>NSCloudStorageUsageDescription</key><string>CloudShelf stores selected backups in iCloud Drive and Google Drive, and restores them to their original locations.</string>
+    <key>NSHumanReadableCopyright</key><string>CloudShelf • Personal Mac storage manager</string>
+</dict>
+</plist>
